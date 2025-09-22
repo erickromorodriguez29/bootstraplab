@@ -1,0 +1,23 @@
+body {
+    background-color: #cf7f16;
+    color: #212529;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+.btn {
+    background-color: #007bff;
+    font-family:fantasy;
+    color:aliceblue
+}
+.btn-group .btn {
+    margin-right: 5px;
+    background-color: #a72881;
+    color: white;
+}
+.card {
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 15px;
+    background-color: #85b434;
+    margin-top: 20px;
+}
